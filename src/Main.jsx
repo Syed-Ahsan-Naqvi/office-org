@@ -5,8 +5,7 @@ import About from "./components/About"
 import Services from "./components/Services"
 import Team from "./components/Team"
 import Partners from "./components/Partners"
-// import FaQ from "./components/FaQ"
-// import News from "./components/News"
+// import Testing from "./components/Video"
 import team3 from "./images/image3-removebg-preview.png"
 
 
@@ -36,6 +35,7 @@ export default function Main() {
                     <Route path='/services' element={<Services />} ></Route>
                     <Route path='/team' element={<Team />} ></Route>
                     <Route path='/contact' element={<Partners />} ></Route>
+                    {/* <Route path='/testing' element={<Testing />} ></Route> */}
                     {/* <Route path='/faq' element={<FaQ />} ></Route> */}
                     {/* <Route path='/news' element={<News />} ></Route> */}
 

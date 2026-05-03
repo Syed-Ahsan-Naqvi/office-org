@@ -1,5 +1,5 @@
 
-import './App.css';
+// import './App.css';
 import Main from './Main';
 // import Test from './components/Test';
 // import Test2 from './components/test2';

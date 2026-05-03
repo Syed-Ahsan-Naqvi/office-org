@@ -1,20 +1,21 @@
 import React from 'react'
-// import { Link } from "react-router-dom";
 
 export default function footer() {
     return (
         <div>
-            <footer class="text-center bg-black text-white">
-                <div class="container px-6 pt-6">
-                    <p className=' text-2xl md:text-5xl text-yellow-600'> <span className='font-extrabold'>HASHSTACK  </span>DEVELOPERS</p>
+            <footer className="text-center bg-black text-white">
+                <div className="container px-6 pt-6">
+                    <p data-aos="flip-up" data-aos-easing="ease-out-cubic"
+                        data-aos-duration="3000" className=' text-2xl md:text-5xl text-yellow-600'> <span className='font-extrabold'>HASHSTACK  </span>DEVELOPERS</p>
                     <br />
-                    <div class="flex justify-center mb-6">
-                        <a href="https://www.facebook.com/profile.php?id=61551055655714" type="button" class="rounded-full border-2 border-yellow-600 text-white leading-normal uppercase hover:bg-black hover:bg-opacity-5 focus:outline-none focus:ring-0 transition duration-150 ease-in-out w-9 h-9 m-1">
+                    <div className="flex justify-center mb-6">
+                        <a data-aos="fade-right" data-aos-easing="ease-out-cubic"
+                            data-aos-duration="3000" target='blank' href="https://www.facebook.com/profile.php?id=61551055655714" type="button" className="rounded-full border-2 border-yellow-600 text-white leading-normal uppercase hover:bg-black hover:bg-opacity-5 focus:outline-none focus:ring-0 transition duration-150 ease-in-out w-9 h-9 m-1">
                             <svg aria-hidden="true"
                                 focusable="false"
                                 data-prefix="fab"
                                 data-icon="facebook-f"
-                                class="w-2 h-full mx-auto"
+                                className="w-2 h-full mx-auto"
                                 role="img"
                                 xmlns="http://www.w3.org/2000/svg"
                                 viewBox="0 0 320 512"
@@ -26,12 +27,13 @@ export default function footer() {
                             </svg>
                         </a>
 
-                        <a href="https://twitter.com/hashstack_Pk?s=09" type="button" class="rounded-full border-2 border-yellow-600 text-white leading-normal uppercase hover:bg-black hover:bg-opacity-5 focus:outline-none focus:ring-0 transition duration-150 ease-in-out w-9 h-9 m-1">
+                        <a data-aos="fade-right" data-aos-easing="ease-out-cubic"
+                            data-aos-duration="2000" target='blank' href="https://twitter.com/hashstack_Pk?s=09" type="button" className="rounded-full border-2 border-yellow-600 text-white leading-normal uppercase hover:bg-black hover:bg-opacity-5 focus:outline-none focus:ring-0 transition duration-150 ease-in-out w-9 h-9 m-1">
                             <svg aria-hidden="true"
                                 focusable="false"
                                 data-prefix="fab"
                                 data-icon="twitter"
-                                class="w-3 h-full mx-auto"
+                                className="w-3 h-full mx-auto"
                                 role="img"
                                 xmlns="http://www.w3.org/2000/svg"
                                 viewBox="0 0 512 512"
@@ -43,12 +45,13 @@ export default function footer() {
                             </svg>
                         </a>
 
-                        <a href="mailto:hashstackdevelopers@gmail.com" type="button" class="rounded-full border-2 border-yellow-600 text-white leading-normal uppercase hover:bg-black hover:bg-opacity-5 focus:outline-none focus:ring-0 transition duration-150 ease-in-out w-9 h-9 m-1">
+                        <a data-aos="fade-right" data-aos-easing="ease-out-cubic"
+                            data-aos-duration="1000" target='blank' href="mailto:hashstackdevelopers@gmail.com" type="button" className="rounded-full border-2 border-yellow-600 text-white leading-normal uppercase hover:bg-black hover:bg-opacity-5 focus:outline-none focus:ring-0 transition duration-150 ease-in-out w-9 h-9 m-1">
                             <svg aria-hidden="true"
                                 focusable="false"
                                 data-prefix="fab"
                                 data-icon="google"
-                                class="w-3 h-full mx-auto"
+                                className="w-3 h-full mx-auto"
                                 role="img"
                                 xmlns="http://www.w3.org/2000/svg"
                                 viewBox="0 0 488 512"
@@ -60,12 +63,13 @@ export default function footer() {
                             </svg>
                         </a>
 
-                        <a href="https://instagram.com/hashstackdevelopers?igshid=NDk5N2NlZjQ=" type="button" class="rounded-full border-2 border-yellow-600 text-white leading-normal uppercase hover:bg-black hover:bg-opacity-5 focus:outline-none focus:ring-0 transition duration-150 ease-in-out w-9 h-9 m-1">
+                        <a data-aos="fade-left" data-aos-easing="ease-out-cubic"
+                            data-aos-duration="1000" target='blank' href="https://instagram.com/hashstackdevelopers?igshid=NDk5N2NlZjQ=" type="button" className="rounded-full border-2 border-yellow-600 text-white leading-normal uppercase hover:bg-black hover:bg-opacity-5 focus:outline-none focus:ring-0 transition duration-150 ease-in-out w-9 h-9 m-1">
                             <svg aria-hidden="true"
                                 focusable="false"
                                 data-prefix="fab"
                                 data-icon="instagram"
-                                class="w-3 h-full mx-auto"
+                                className="w-3 h-full mx-auto"
                                 role="img"
                                 xmlns="http://www.w3.org/2000/svg"
                                 viewBox="0 0 448 512"
@@ -77,12 +81,13 @@ export default function footer() {
                             </svg>
                         </a>
 
-                        <a href="https://www.linkedin.com/company/hashstack-developers/" type="button" class="rounded-full border-2 border-yellow-600 text-white leading-normal uppercase hover:bg-black hover:bg-opacity-5 focus:outline-none focus:ring-0 transition duration-150 ease-in-out w-9 h-9 m-1">
+                        <a data-aos="fade-left" data-aos-easing="ease-out-cubic"
+                            data-aos-duration="2000" target='blank' href="https://www.linkedin.com/company/hashstack-developers/" type="button" className="rounded-full border-2 border-yellow-600 text-white leading-normal uppercase hover:bg-black hover:bg-opacity-5 focus:outline-none focus:ring-0 transition duration-150 ease-in-out w-9 h-9 m-1">
                             <svg aria-hidden="true"
                                 focusable="false"
                                 data-prefix="fab"
                                 data-icon="linkedin-in"
-                                class="w-3 h-full mx-auto"
+                                className="w-3 h-full mx-auto"
                                 role="img"
                                 xmlns="http://www.w3.org/2000/svg"
                                 viewBox="0 0 448 512"
@@ -94,12 +99,13 @@ export default function footer() {
                             </svg>
                         </a>
 
-                        <a href="https://github.com/Hashstack-Developers" type="button" class="rounded-full border-2 border-yellow-600 text-white leading-normal uppercase hover:bg-black hover:bg-opacity-5 focus:outline-none focus:ring-0 transition duration-150 ease-in-out w-9 h-9 m-1">
+                        <a data-aos="fade-left" data-aos-easing="ease-out-cubic"
+                            data-aos-duration="3000" target='blank' href="https://github.com/Hashstack-Developers" type="button" className="rounded-full border-2 border-yellow-600 text-white leading-normal uppercase hover:bg-black hover:bg-opacity-5 focus:outline-none focus:ring-0 transition duration-150 ease-in-out w-9 h-9 m-1">
                             <svg aria-hidden="true"
                                 focusable="false"
                                 data-prefix="fab"
                                 data-icon="github"
-                                class="w-3 h-full mx-auto"
+                                className="w-3 h-full mx-auto"
                                 role="img"
                                 xmlns="http://www.w3.org/2000/svg"
                                 viewBox="0 0 496 512"
@@ -114,17 +120,17 @@ export default function footer() {
 
                     <div>
                         <form action="letter.php" method='POST'>
-                            <div class="grid md:grid-cols-3 gird-cols-1 gap-4  justify-center items-center">
-                                <div class="md:ml-auto md:mb-6">
-                                    <p class="">
+                            <div className="grid md:grid-cols-3 gird-cols-1 gap-4  justify-center items-center">
+                                <div className="md:ml-auto md:mb-6">
+                                    <p className="">
                                         <strong>Sign up for our newsletter</strong>
                                     </p>
                                 </div>
 
-                                <div class="md:mb-6 ">
+                                <div className="md:mb-6 ">
                                     <input
                                         type="email"
-                                        class="
+                                        className="
                                             relative
                 form-control
                 block
@@ -147,8 +153,9 @@ export default function footer() {
                                         placeholder="Email address" />
                                 </div>
 
-                                <div class="md:mr-auto mb-6 relative ">
-                                    <button type="submit" className="  relative focus:outline-none text-white  bg-yellow-600 hover:bg-yellow-600 focus:ring-4 focus:ring-yellow-300  rounded-lg text-xl px-5 py-2.5 mr-2 mb-2 dark:focus:ring-yellow-900 font-bold">
+                                <div className="md:mr-auto mb-6 relative ">
+                                    <button data-aos="flip-up" data-aos-easing="ease-out-cubic"
+                                        data-aos-duration="3000" type="submit" className="  relative focus:outline-none text-white  bg-yellow-600 hover:bg-yellow-600 focus:ring-4 focus:ring-yellow-300  rounded-lg text-xl px-5 py-2.5 mr-2 mb-2 dark:focus:ring-yellow-900 font-bold">
                                         Subscribe
                                     </button>
                                 </div>
@@ -156,93 +163,21 @@ export default function footer() {
                         </form>
                     </div>
 
-                    <div class="mb-6">
-                        <p>
+                    <div className="mb-6">
+                        <p data-aos="fade-in" data-aos-easing="ease-out-cubic"
+                            data-aos-duration="3000" >
                             Meet your digital needs with HashStackDevelopers. Turn ideas into reality, one innovation at a time. Please contact Hashstackdevelopers and let's start the journey to success together.
                         </p>
                     </div>
 
-                    {/* <div class="grid lg:grid-cols-4 md:grid-cols-2">
-                            <div class="mb-6">
-                                <h5 class="uppercase font-bold mb-2.5">Links</h5>
 
-                                <ul class="list-none mb-0">
-                                    <li>
-                                        <a href="#!" class="text-white">Link 1</a>
-                                    </li>
-                                    <li>
-                                        <a href="#!" class="text-white">Link 2</a>
-                                    </li>
-                                    <li>
-                                        <a href="#!" class="text-white">Link 3</a>
-                                    </li>
-                                    <li>
-                                        <a href="#!" class="text-white">Link 4</a>
-                                    </li>
-                                </ul>
-                            </div>
 
-                            <div class="mb-6">
-                                <h5 class="uppercase font-bold mb-2.5">Links</h5>
 
-                                <ul class="list-none mb-0">
-                                    <li>
-                                        <a href="#!" class="text-white">Link 1</a>
-                                    </li>
-                                    <li>
-                                        <a href="#!" class="text-white">Link 2</a>
-                                    </li>
-                                    <li>
-                                        <a href="#!" class="text-white">Link 3</a>
-                                    </li>
-                                    <li>
-                                        <a href="#!" class="text-white">Link 4</a>
-                                    </li>
-                                </ul>
-                            </div>
 
-                            <div class="mb-6">
-                                <h5 class="uppercase font-bold mb-2.5">Links</h5>
-
-                                <ul class="list-none mb-0">
-                                    <li>
-                                        <a href="#!" class="text-white">Link 1</a>
-                                    </li>
-                                    <li>
-                                        <a href="#!" class="text-white">Link 2</a>
-                                    </li>
-                                    <li>
-                                        <a href="#!" class="text-white">Link 3</a>
-                                    </li>
-                                    <li>
-                                        <a href="#!" class="text-white">Link 4</a>
-                                    </li>
-                                </ul>
-                            </div>
-
-                            <div class="mb-6">
-                                <h5 class="uppercase font-bold mb-2.5">Links</h5>
-
-                                <ul class="list-none mb-0">
-                                    <li>
-                                        <a href="#!" class="text-white">Link 1</a>
-                                    </li>
-                                    <li>
-                                        <a href="#!" class="text-white">Link 2</a>
-                                    </li>
-                                    <li>
-                                        <a href="#!" class="text-white">Link 3</a>
-                                    </li>
-                                    <li>
-                                        <a href="#!" class="text-white">Link 4</a>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div> */}
                 </div>
 
-                <div class="text-center p-4">
-                    © 2021 Copyright: <span class="text-white" >hashstackdevelopers</span>
+                <div className="text-center p-4">
+                    © 2021 - 2024 Copyright: <span className="text-white" >Hashstack Developers. All rights reserved</span>
                 </div>
             </footer>
         </div>

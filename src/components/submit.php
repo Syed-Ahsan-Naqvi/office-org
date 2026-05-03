@@ -9,7 +9,6 @@ $clientMessage = $_POST['message'];
 echo "$startAirport";
 
 
-// Connect to MySQL database
 $host = 'localhost';
 $db = 'u577021018_newHash';
 $user = 'u577021018_newHashstack';
@@ -25,9 +24,7 @@ $sql = "INSERT INTO clients (clientName, clientEmail, clientMessage) VALUES ('$c
 
 
 if ($conn->query($sql) === TRUE) {
-    // echo "Form submitted successfully!";
-    // header('Location: '."https://accounts.o2.co.uk");
-    // header("Location: accounts.o2.co.uk/signin");
+ 
     echo '<script type="text/javascript">
            window.location = "https://hashstackdevelopers.com"
       </script>';
