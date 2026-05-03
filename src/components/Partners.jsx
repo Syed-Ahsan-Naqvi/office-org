@@ -51,8 +51,9 @@ export default function Contact() {
                                 <h2 className="title-font font-semibold text-gray-900 tracking-widest text-xs mt-4 ">EMAIL</h2>
                                 <p className="text-indigo-500 leading-relaxed text-sm "><a href="mailto:hashstackdevelopers@gmail.com">hashstackdevelopers@gmail.com</a></p>
                                 <h2 className="title-font font-semibold text-gray-900 tracking-widest text-xs mt-4">PHONE</h2>
-                                <span className='hidden md:flex'><a href="https://web.whatsapp.com/send?phone=49 173 3819311">+49 173 3819311</a></span>
-                                <span className='flex md:hidden'><a href="whatsapp://send?phone=49 173 3819311">+49 173 3819311</a></span>
+                                <span>-</span>
+                                {/* <span className='hidden md:flex'><a href="https://web.whatsapp.com/send?phone=49 173 3819311">+49 173 3819311</a></span> */}
+                                {/* <span className='flex md:hidden'><a href="whatsapp://send?phone=49 173 3819311">+49 173 3819311</a></span> */}
                             </div>
                         </div>
 
@@ -72,8 +73,9 @@ export default function Contact() {
                                 <h2 className="title-font font-semibold text-gray-900 tracking-widest text-xs mt-4">EMAIL</h2>
                                 <p className="text-indigo-500 leading-relaxed text-sm "><a href="mailto:hashstackdevelopers@gmail.com">hashstackdevelopers@gmail.com</a></p>
                                 <h2 className="title-font font-semibold text-gray-900 tracking-widest text-xs mt-4">PHONE</h2>
-                                <span className='hidden md:flex'><a href="https://web.whatsapp.com/send?phone=1646484524">+1 647 648 4524</a></span>
-                                <span className='flex md:hidden'><a href="whatsapp://send?phone=16476484524">+1 647 648 4524</a></span>
+                                <span>-</span>
+                                {/* <span className='hidden md:flex'><a href="https://web.whatsapp.com/send?phone=1646484524">+1 647 648 4524</a></span> */}
+                                {/* <span className='flex md:hidden'><a href="whatsapp://send?phone=16476484524">+1 647 648 4524</a></span> */}
                             </div>
                         </div>
 
@@ -106,8 +108,9 @@ export default function Contact() {
                                 <h2 className="title-font font-semibold text-gray-900 tracking-widest text-xs mt-4 ">EMAIL</h2>
                                 <p className="text-indigo-500 leading-relaxed text-sm "><a href="mailto:hashstackdevelopers@gmail.com">hashstackdevelopers@gmail.com</a></p>
                                 <h2 className="title-font font-semibold text-gray-900 tracking-widest text-xs mt-4">PHONE</h2>
-                                <span className='hidden md:flex'><a href="https://web.whatsapp.com/send?phone=15512271127">+1 551 227 1127</a></span>
-                                <span className='flex md:hidden'><a href="whatsapp://send?phone=15512271127">+1 551 227 1127</a></span>
+                                <span>-</span>
+                                {/* <span className='hidden md:flex'><a href="https://web.whatsapp.com/send?phone=15512271127">+1 551 227 1127</a></span> */}
+                                {/* <span className='flex md:hidden'><a href="whatsapp://send?phone=15512271127">+1 551 227 1127</a></span> */}
                             </div>
                         </div>
 

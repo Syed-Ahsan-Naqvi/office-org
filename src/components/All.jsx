@@ -66,26 +66,26 @@ export default function All() {
             <div className='h-8 w-full bg-yellow-600 absolute z-10 ' >
 
                 <div className='flex justify-end ' >
-                    <div className='w-full text-white flex justify-between ' >
+                    <div className='w-full text-white flex justify-center ' >
 
 
                         <div data-aos="fade-down" data-aos-easing="ease-out-cubic"
                             data-aos-duration="1000" className=' hidden pt-[2px]   w-full md:flex justify-center' >
-                            <span className='flex  ' ><Flag code="usa" width="30" height="5" /> &nbsp; <a target='blank' href="https://web.whatsapp.com/send?phone=15512271127" className='font-mono' >: +1 551 227 1127</a> </span>
-                            <span className='flex ml-12 ' ><Flag code="DE" width="30" height="5" /> &nbsp; <a target='blank' href="https://web.whatsapp.com/send?phone=491733819311" className='font-mono' > : +49 173 3819311</a> </span>
+                            {/* <span className='flex  ' ><Flag code="usa" width="30" height="5" /> &nbsp; <a target='blank' href="https://web.whatsapp.com/send?phone=15512271127" className='font-mono' >: +1 551 227 1127</a> </span>
+                            <span className='flex ml-12 ' ><Flag code="DE" width="30" height="5" /> &nbsp; <a target='blank' href="https://web.whatsapp.com/send?phone=491733819311" className='font-mono' > : +49 173 3819311</a> </span> */}
                             <span className='flex ml-12 ' ><Flag code="pak" width="30" height="5" /> &nbsp; <a target='blank' href="https://web.whatsapp.com/send?phone=92 3210006260" className='font-mono' >  : +92 321 0006260</a> </span>
-                            <span className='flex ml-12 ' ><Flag code="CAN" width="30" height="5" /> &nbsp; <a target='blank' href="https://web.whatsapp.com/send?phone=16476484524" className='font-mono' >  : +1 647 648 4524</a> </span>
+                            {/* <span className='flex ml-12 ' ><Flag code="CAN" width="30" height="5" /> &nbsp; <a target='blank' href="https://web.whatsapp.com/send?phone=16476484524" className='font-mono' >  : +1 647 648 4524</a> </span> */}
 
                         </div>
 
 
-                        <div className="  flex md:hidden justify-between bg-yellow-600 h-10" >
+                        <div className="  flex md:hidden justify-center bg-yellow-600 h-4" >
                             <div data-aos="fade-down" data-aos-easing="ease-out-cubic"
                                 data-aos-duration="1000" className='flex pt-[5px]' >
-                                <span className='flex text-xs  ' ><Flag code="usa" width="17" height="5" /> &nbsp; <a target='blank' href="whatsapp://send?phone=15512271127" className='font-mono' >+1 551 2271127 </a> </span>
-                                <span className='flex text-xs ml-2 ' ><Flag code="DE" width="17" height="5" /> &nbsp; <a target='blank' href="whatsapp://send?phone=491733819311" className='font-mono' >+49 173 3819311</a> </span>
+                                {/* <span className='flex text-xs  ' ><Flag code="usa" width="17" height="5" /> &nbsp; <a target='blank' href="whatsapp://send?phone=15512271127" className='font-mono' >+1 551 2271127 </a> </span>     */}
+                                {/* <span className='flex text-xs ml-2 ' ><Flag code="DE" width="17" height="5" /> &nbsp; <a target='blank' href="whatsapp://send?phone=491733819311" className='font-mono' >+49 173 3819311</a> </span> */}
                                 <span className='flex text-xs ml-2 ' ><Flag code="pak" width="17" height="5" /> &nbsp; <a target='blank' href="whatsapp://send?phone=923210006260" className='font-mono' >+92 321 0006260 </a> </span>
-                                <span className='flex text-xs ml-2 ' ><Flag code="CAN" width="17" height="5" /> &nbsp; <a target='blank' href="whatsapp://send?phone=16476484524" className='font-mono' >+1 647 648 4524</a> </span>
+                                {/* <span className='flex text-xs ml-2 ' ><Flag code="CAN" width="17" height="5" /> &nbsp; <a target='blank' href="whatsapp://send?phone=16476484524" className='font-mono' >+1 647 648 4524</a> </span> */}
                             </div>
                         </div>
                     </div>

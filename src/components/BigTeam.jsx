@@ -53,7 +53,7 @@ export default function SmallTeam() {
                         {hoveredImage === "img6" && (
 
                             <div className='bg-yellow-600   p-2 w-40 mr-1  border-2 shadow-lg border-black z-10 absolute top-[20%] right-[100%] border-r-4  rounded-l-2xl' >
-                                <p className='text-sm text-right font-semibold tracking-wider ' >Muzammil Mughal</p>
+                                <p className='text-sm text-right font-semibold tracking-wider ' >Will be updated soon</p>
                                 <p className='text-sm text-white text-right font-semibold tracking-wider' >IT Manager</p>
                             </div>
                         )}
@@ -68,7 +68,7 @@ export default function SmallTeam() {
                         {hoveredImage === "img5" && (
 
                             <div className='bg-yellow-600 p-2 w-36 ml-1  border-2 shadow-lg border-black z-10 absolute top-[20%] left-[100%] border-l-4  rounded-r-2xl' >
-                                <p className='text-sm font-semibold tracking-wider ' >Arooj Raja</p>
+                                <p className='text-sm font-semibold tracking-wider ' >Will be updated soon</p>
                                 <p className='text-sm text-white font-semibold tracking-wider' >Project Manager</p>
                             </div>)
 
@@ -101,7 +101,7 @@ export default function SmallTeam() {
                             onMouseLeave={handleMouseLeave}
                             className="w-24 h-24  rounded-full absolute top-20 -right-5"><img src={img3} alt="" className='rounded-full h-24 w-24 object-cover border-2 border-yellow-400' />
                             {hoveredImage === "img3" && (<div className='bg-yellow-600 p-2 w-48 ml-1  border-2 shadow-lg border-black z-10 absolute top-[20%] left-[100%] border-l-4  rounded-r-2xl' >
-                                <p className='text-sm font-semibold tracking-wider ' >Talha Rizwan</p>
+                                <p className='text-sm font-semibold tracking-wider ' >Will be updated soon</p>
                                 <p className='text-sm text-white font-semibold tracking-wider' >Chief Marketing Officer</p>
                             </div>)}
                         </div>
