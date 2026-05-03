@@ -3,7 +3,7 @@ import React from 'react'
 export default function footer() {
     return (
         <div>
-            <footer className="text-center bg-black text-white">
+            <footer className="text-center bg-black text-white flex flex-col items-center justify-center">
                 <div className="container px-6 pt-6">
                     <p data-aos="flip-up" data-aos-easing="ease-out-cubic"
                         data-aos-duration="3000" className=' text-2xl md:text-5xl text-yellow-600'> <span className='font-extrabold'>HASHSTACK  </span>DEVELOPERS</p>
@@ -177,7 +177,7 @@ export default function footer() {
                 </div>
 
                 <div className="text-center p-4">
-                    © 2021 - 2024 Copyright: <span className="text-white" >Hashstack Developers. All rights reserved</span>
+                    © 2021 - 2026 Copyright: <span className="text-white" >Hashstack Developers. All rights reserved</span>
                 </div>
             </footer>
         </div>
