@@ -53,7 +53,7 @@ export default function SmallTeam() {
                         {hoveredImage === "img6" && (
 
                             <div className='bg-yellow-600   p-2 w-40 mr-1  border-2 shadow-lg border-black z-10 absolute top-[20%] right-[100%] border-r-4  rounded-l-2xl' >
-                                <p className='text-sm text-right font-semibold tracking-wider ' >Will be updated soon</p>
+                                <p className='text-sm text-right font-semibold tracking-wider ' >Moona Arif</p>
                                 <p className='text-sm text-white text-right font-semibold tracking-wider' >IT Manager</p>
                             </div>
                         )}
@@ -68,7 +68,7 @@ export default function SmallTeam() {
                         {hoveredImage === "img5" && (
 
                             <div className='bg-yellow-600 p-2 w-36 ml-1  border-2 shadow-lg border-black z-10 absolute top-[20%] left-[100%] border-l-4  rounded-r-2xl' >
-                                <p className='text-sm font-semibold tracking-wider ' >Will be updated soon</p>
+                                <p className='text-sm font-semibold tracking-wider ' >Eesham Haroon</p>
                                 <p className='text-sm text-white font-semibold tracking-wider' >Project Manager</p>
                             </div>)
 

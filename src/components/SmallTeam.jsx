@@ -66,14 +66,14 @@ export default function SmallTeam() {
                     <div className="w-14 h-14 bg-yellow-600 rounded-full absolute top-[40px] left-[0px]">
                         <img src={img6} alt="" className="rounded-full h-14 w-14 contrast-100 object-cover border-2 border-yellow-300" ref={el => (imageRefs.current[0] = el)} />
                         {centerIndex === 0 && <div className='bg-yellow-600  p-[6px] w-[120px] ml-1  border-2 shadow-lg border-black z-10 absolute top-[10%] left-[100%] border-l-4  rounded-r-2xl' >
-                            <p className='text-[10px] font-semibold tracking-wider ' >Will be updated soon</p>
+                            <p className='text-[10px] font-semibold tracking-wider ' >Moona Arif</p>
                             <p className='text-[8px] text-white  font-semibold tracking-wider' >IT Manager</p>
                         </div>}
                     </div>
                     <div className="w-14 h-14 bg-yellow-600 rounded-full absolute bottom-[40px] right-[0px]">
                         <img src={img5} alt="" className="rounded-full h-14 w-14 contrast-100 object-cover border-2 border-yellow-300" ref={el => (imageRefs.current[2] = el)} />
                         {centerIndex === 2 && <div className='bg-yellow-600 p-[6px] w-24 mt-1  border-2 shadow-lg border-black z-10 absolute top-[100%] right-0 border-t-4  rounded-b-2xl' >
-                            <p className='text-[10px] text-left font-semibold tracking-wider ' >Will be updated soon</p>
+                            <p className='text-[10px] text-left font-semibold tracking-wider ' >Eesham Haroon</p>
                             <p className='text-[8px] text-left text-white font-semibold tracking-wider' >Project Manager</p>
                         </div>}
                     </div>
